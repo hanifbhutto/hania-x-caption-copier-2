@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X Caption Copier & Publisher Guide</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fa-brands.fa-x-twitter fa-solid"></i> X Caption Hub</h1>
+            <p class="subtitle">Copy your generated captions, download your images, and post to X in seconds.</p>
+        </header>
+
+        <main>
+            <!-- Captions Section -->
+            <section class="captions-section">
+                <h2><i class="fa-solid fa-list-check"></i> Generated Captions</h2>
+                <div id="captions-container" class="captions-grid">
+                    <!-- Dynamically populated by app.js -->
+                </div>
+            </section>
+
+            <!-- Instructions Section -->
+            <section class="instructions-section">
+                <h2><i class="fa-solid fa-circle-question"></i> How to Post on X</h2>
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <div class="step-number">1</div>
+                        <h3>Save Images</h3>
+                        <p>Ensure your generated images are saved to your device's photo gallery or downloads folder.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">2</div>
+                        <h3>Copy Caption</h3>
+                        <p>Click the <strong>Copy</strong> button on your favorite caption above to save it to your clipboard.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">3</div>
+                        <h3>Upload & Paste</h3>
+                        <p>Open <a href="https://twitter.com" target="_blank">X (Twitter)</a>, click post, upload the image from your gallery, and paste your caption.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- GitHub Pages Deployment Guide -->
+            <section class="github-guide-section">
+                <h2><i class="fa-brands fa-github"></i> Publish on GitHub Pages</h2>
+                <div class="guide-box">
+                    <ol>
+                        <li>Create a new public repository on GitHub.</li>
+                        <li>Upload these files (<code>index.html</code>, <code>style.css</code>, <code>app.js</code>) to the repository.</li>
+                        <li>Go to your repository <strong>Settings</strong> &gt; <strong>Pages</strong>.</li>
+                        <li>Under <strong>Build and deployment</strong>, select <code>Deploy from a branch</code> and set the branch to <code>main</code> (or <code>master</code>) / <code>/(root)</code>.</li>
+                        <li>Save and visit your live GitHub Pages URL!</li>
+                    </ol>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2023 X Caption Hub. Built for creators.</p>
+        </footer>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast hidden">
+        <i class="fa-solid fa-check-circle"></i> Caption copied to clipboard!
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
